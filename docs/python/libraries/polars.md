@@ -50,6 +50,17 @@ Every column has exactly one dtype. Polars does not convert silently, you cast.
 Most common dtypes: <br>
 `pl.Int64`, `pl.Float64`, `pl.Utf8` (string), `pl.Boolean`, `pl.Date`, `pl.Datetime`, `pl.List`, `pl.Object` (generic Python object)
 
+**during creating/loading a DataFrame**
+
+```python title="schema_overrides"
+df = pl.read_csv("data.csv", schema_overrides={"age": pl.Float64})
+```
+
+!!! tip ""
+    `schema_overrides` is *flexible* and lets you also set the dtype only for certain columns, while `schema` requires you to set the dtype for *all columns*.
+
+**After creating/loading a DataFrame**
+
 ```python title="Casting Data Types"
 df = df.with_columns(pl.col("age").cast(pl.Float64))  # cast age to float
 pl.col("x").cast(pl.Int8, strict=False)    # failed casts become null instead of raising

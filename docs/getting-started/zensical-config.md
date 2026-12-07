@@ -76,10 +76,10 @@ You can set the *primary* and *accent* colors of your site. Either in the simple
             <code>red</code>
         </td>
         <td>
-            <img src="../assets/images/config-color-red.png" alt="Red color scheme" width="150">
+            <img src="./assets/images/config-color-red.png" alt="Red color scheme" width="150">
         </td>
         <td>
-            <img src="../assets/images/config-color-pink.png" alt="Pink color scheme" width="150">
+            <img src="./assets/images/config-color-pink.png" alt="Pink color scheme" width="150">
         </td>
         <td>
             <code>pink</code>
@@ -90,10 +90,10 @@ You can set the *primary* and *accent* colors of your site. Either in the simple
             <code>purple</code>
         </td>
         <td>
-            <img src="../assets/images/config-color-purple.png" alt="Purple color scheme" width="150">
+            <img src="./assets/images/config-color-purple.png" alt="Purple color scheme" width="150">
         </td>
         <td>
-            <img src="../assets/images/config-color-deep-purple.png" alt="Deep Purple color scheme" width="150">
+            <img src="./assets/images/config-color-deep-purple.png" alt="Deep Purple color scheme" width="150">
         </td>
         <td>
             <code>deep purple</code>
@@ -104,10 +104,10 @@ You can set the *primary* and *accent* colors of your site. Either in the simple
             <code>indigo</code>
         </td>
         <td>
-            <img src="../assets/images/config-color-indigo.png" alt="Indigo color scheme" width="150">
+            <img src="./assets/images/config-color-indigo.png" alt="Indigo color scheme" width="150">
         </td>
         <td>
-            <img src="../assets/images/config-color-blue.png" alt="Blue color scheme" width="150">
+            <img src="./assets/images/config-color-blue.png" alt="Blue color scheme" width="150">
         </td>
         <td>
             <code>blue</code>
@@ -118,10 +118,10 @@ You can set the *primary* and *accent* colors of your site. Either in the simple
             <code>light blue</code>
         </td>
         <td>
-            <img src="../assets/images/config-color-light-blue.png" alt="Light Blue color scheme" width="150">
+            <img src="./assets/images/config-color-light-blue.png" alt="Light Blue color scheme" width="150">
         </td>
         <td>
-            <img src="../assets/images/config-color-cyan.png" alt="Cyan color scheme" width="150">
+            <img src="./assets/images/config-color-cyan.png" alt="Cyan color scheme" width="150">
         </td>
         <td>
             <code>cyan</code>
@@ -132,10 +132,10 @@ You can set the *primary* and *accent* colors of your site. Either in the simple
             <code>teal</code>
         </td>
         <td>
-            <img src="../assets/images/config-color-teal.png" alt="Teal color scheme" width="150">
+            <img src="./assets/images/config-color-teal.png" alt="Teal color scheme" width="150">
         </td>
         <td>
-            <img src="../assets/images/config-color-green.png" alt="Green color scheme" width="150">
+            <img src="./assets/images/config-color-green.png" alt="Green color scheme" width="150">
         </td>
         <td>
             <code>green</code>
@@ -146,10 +146,10 @@ You can set the *primary* and *accent* colors of your site. Either in the simple
             <code>light green</code>
         </td>
         <td>
-            <img src="../assets/images/config-color-light-green.png" alt="Light Green color scheme" width="150">
+            <img src="./assets/images/config-color-light-green.png" alt="Light Green color scheme" width="150">
         </td>
         <td>
-            <img src="../assets/images/config-color-lime.png" alt="Lime color scheme" width="150">
+            <img src="./assets/images/config-color-lime.png" alt="Lime color scheme" width="150">
         </td>
         <td>
             <code>lime</code>
@@ -160,10 +160,10 @@ You can set the *primary* and *accent* colors of your site. Either in the simple
             <code>yellow</code>
         </td>
         <td>
-            <img src="../assets/images/config-color-yellow.png" alt="Yellow color scheme" width="150">
+            <img src="./assets/images/config-color-yellow.png" alt="Yellow color scheme" width="150">
         </td>
         <td>
-            <img src="../assets/images/config-color-amber.png" alt="Amber color scheme" width="150">
+            <img src="./assets/images/config-color-amber.png" alt="Amber color scheme" width="150">
         </td>
         <td>
             <code>amber</code>
@@ -174,10 +174,10 @@ You can set the *primary* and *accent* colors of your site. Either in the simple
             <code>orange</code>
         </td>
         <td>
-            <img src="../assets/images/config-color-orange.png" alt="Orange color scheme" width="150">
+            <img src="./assets/images/config-color-orange.png" alt="Orange color scheme" width="150">
         </td>
         <td>
-            <img src="../assets/images/config-color-deep-orange.png" alt="Deep Orange color scheme" width="150">
+            <img src="./assets/images/config-color-deep-orange.png" alt="Deep Orange color scheme" width="150">
         </td>
         <td>
             <code>deep orange</code>

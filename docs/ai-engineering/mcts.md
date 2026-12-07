@@ -30,9 +30,9 @@ You then repeat this process for a number of iterations. The best action to take
 
 The UCB1 score (Upper Confidence Bound) is used to balance explorationa and exploitation when selecting child nodes. It is calculated as follows:
 
-$$UCB1(S_i) = \frac{Q(S_i)}{N(S_i)} + c \cdot \sqrt{\frac{2 \cdot \ln(N)}{N(S_i)}}$$
+$$Q(s, a) = \frac{reward_sum}{n_{(s, a)}} + c \cdot \sqrt{\frac{2 \cdot \ln N(s)}{n_{(s, a)}}}$$
 
-- `Q(S_i)` = total reward of the child node `S_i` (sum of all results from rollouts)
-- `N(S_i)` = number of visits to the child node `S_i`
-- `N` = number of total visits to ANY action! (So it increments with every iteration)
-- `c` = exploration parameter (higher = more exploration, lower = more exploitation) -> often set to $\sqrt{2}$
+- `reward_sum` = total reward of the node
+- `n_{(s, a)}` = number of times the node has been visited
+- `N(s)` = number of times the parent node has been visited
+- `c` = exploration parameter (higher values encourage exploration) -> often set to `sqrt(2)`.

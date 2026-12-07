@@ -9,11 +9,18 @@ copyright = "&copy; 2026 mocatex"
 docs_dir = "docs"
 dev_addr = "localhost:2020"
 
-extra_css = ["assets/styles/overrides.css"]
+extra_css = [
+    "assets/styles/overrides.css",
+    "https://unpkg.com/katex@0/dist/katex.min.css",
+]
 
 extra_javascript = [
     "https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js",
     "javascripts/tablesort.js",
+
+    "assets/javascripts/katex.js",                               # for rendering math
+    "https://unpkg.com/katex@0/dist/katex.min.js",
+    "https://unpkg.com/katex@0/dist/contrib/auto-render.min.js",
 ]
 
 [project.theme]
@@ -102,6 +109,10 @@ kwds = { case = "lower" }
 [project.markdown_extensions.pymdownx.mark]
 [project.markdown_extensions.pymdownx.tilde]
 
+[project.markdown_extensions.pymdownx.arithmatex]
+generic = true
+
+# Math & LaTeX
 # Grid & Grid-Cards
 [project.markdown_extensions.attr_list]
 [project.markdown_extensions.md_in_html]

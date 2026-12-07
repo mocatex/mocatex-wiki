@@ -1,0 +1,30 @@
+vars: {
+    d2-config: {
+        layout-engine: tala
+    }
+}
+
+Start
+CurrentNode: "current = S_0"
+
+IsLeaf: "is current Node \na leaf node?" {shape: diamond}
+Selection: "select child node \nwith highest UCB1(S_i) value"
+IsUnvisited: "is current Node \nunvisited? (n = 0)" {shape: diamond}
+Expansion: "Add child node for \neach possible action a_i"
+NewCurrent: "current = first new \nchild node"
+Rollout: "Rollout"
+
+RolloutDirect: "Rollout"
+
+
+Start -> CurrentNode
+CurrentNode -> IsLeaf
+
+IsLeaf -> Selection: No
+Selection -> IsLeaf
+IsLeaf -> IsUnvisited: Yes
+
+IsUnvisited -> RolloutDirect: Yes
+IsUnvisited -> Expansion: No
+Expansion -> NewCurrent
+NewCurrent -> Rollout

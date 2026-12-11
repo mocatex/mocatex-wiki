@@ -12,13 +12,31 @@
 /* Center images with the "center" class */
 img.center {
     display: block;
-    margin-left: auto;
     margin-right: auto;
+    margin-left: auto;
 }
 
 /* Adjust the width of the secondary sidebar -> table of contents */
 .md-sidebar--secondary {
     width: 22%;
+}
+
+/* Highlight the active link in the navigation bar */
+[data-md-color-scheme="default"] .md-nav__link.md-nav__link--passed.md-nav__link--active {
+    background-color: #eaeaea;
+    font-weight: bold;
+}
+[data-md-color-scheme="slate"] .md-nav__link.md-nav__link--passed.md-nav__link--active {
+    background-color: #202020;
+    font-weight: bold;
+}
+
+/* same highlight on hover */
+[data-md-color-scheme="default"] .md-nav__link:hover {
+    font-weight: bold;
+}
+[data-md-color-scheme="slate"] .md-nav__link:hover {
+    font-weight: bold;
 }
 
 /* make content area wider */
@@ -43,6 +61,7 @@ img.center {
     font-size: 1.25em;
 }
 
+/* make tables smaller and more compact */
 .md-typeset table:not([class]) {
     font-size: 0.7rem;
 }
@@ -51,12 +70,39 @@ img.center {
     padding: 0.4em 1.25em;
 }
 
-/* make code snippet background better visible (not code blocks) */
-.md-typeset code:not([class]) {
-    background-color: #2e263a;
+/* Inline code in light mode */
+[data-md-color-scheme="default"] .md-typeset code:not([class]) {
+    background-color: #eadffb;
+    color: #1f1b24;
+}
+
+/* Inline code in dark mode */
+[data-md-color-scheme="slate"] .md-typeset code:not([class]) {
+    background-color: #362f40;
+    color: #ffffff;
 }
 
 /* make admonition block text bigger */
 .md-typeset .admonition {
     font-size: 0.75rem;
+}
+
+/* Black bold text in light mode */
+[data-md-color-scheme="default"] .md-typeset strong,
+[data-md-color-scheme="default"] .md-typeset b {
+    color: #0a0a0a;
+}
+
+/* White bold text in dark mode */
+[data-md-color-scheme="slate"] .md-typeset strong,
+[data-md-color-scheme="slate"] .md-typeset b {
+    color: #fafafa;
+}
+
+/* Reduce top and bottom spacing for block math formulas ($$...$$) */
+.md-typeset div.arithmatex,
+.md-typeset .arithmatex > mjx-container[display="true"],
+.md-typeset .katex-display {
+    margin-top: 0em;
+    margin-bottom: 0em;
 }
